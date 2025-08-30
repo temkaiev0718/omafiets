@@ -1,0 +1,387 @@
+{
+  "sections": {
+    "dac_slideshow_swiper_TFrcTU": {
+      "type": "dac-slideshow-swiper",
+      "blocks": {
+        "image_L6cTQL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/newnes5.webp",
+            "content_position": "overlay",
+            "subheading": "",
+            "title": "Book a service",
+            "title_2": "",
+            "content": "",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.32) 2%, rgba(4, 4, 4, 0) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_L6cTQL"
+      ],
+      "name": "Swiper Slideshow (DAC)",
+      "settings": {
+        "color_scheme": "",
+        "allow_transparent_header": true,
+        "show_next_section_button": false,
+        "media_size": "auto",
+        "enable_custom_height": true,
+        "container_height_mob": "60",
+        "container_height_desk": "60",
+        "container_width": false,
+        "show_initial_transition": false,
+        "autoplay": true,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "multi_column_xJVtU7": {
+      "type": "multi-column",
+      "blocks": {
+        "image_with_text_fciBJL": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/workshop-icon-calendar_6a34b17c-5af3-4f78-b474-49ca8e65f94a.svg",
+            "title": "1. Book a service",
+            "heading_tag": "h4",
+            "content": "<p>Every 6 - 12 months<\/p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_LBrWzE": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/workshop-icon-bike_461eb7a3-3e48-4dd2-9bf2-47b0495482fe.svg",
+            "title": "2. Drop off your bike",
+            "heading_tag": "h4",
+            "content": "<p>The day prior, or from 8am<\/p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_WWCzeb": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/workshop-icon-phone_e57308e7-e1fd-4de8-98b1-d5f7adce52c6.svg",
+            "title": "3. Areceive a quote",
+            "heading_tag": "h4",
+            "content": "<p>We'll SMS for approval<\/p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_yMpdzx": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/workshop-icon-rocket_48b46e97-0f3f-4b63-b4d5-37fc853ba239.svg",
+            "title": "4. Collect your bike",
+            "heading_tag": "h4",
+            "content": "<p>Normally the same day<\/p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_fciBJL",
+        "image_with_text_LBrWzE",
+        "image_with_text_WWCzeb",
+        "image_with_text_yMpdzx"
+      ],
+      "custom_css": [
+        ".container {font-size: 15px;}"
+      ],
+      "name": "t:sections.multi_column.presets.multi_column.name",
+      "settings": {
+        "color_scheme": "scheme-0cd53f1b-850f-4030-b8a6-4d8de4b9e863",
+        "separate_section_with_border": false,
+        "columns_per_row": 4,
+        "stack_on_mobile": false,
+        "overlap_image": false,
+        "content_alignment": "center",
+        "text_alignment": "center",
+        "spacing": "md",
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
+    "rich_text_nVfFcr": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_8k47pw": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "heading_YKA99r": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "We've been running shop rides around Sydney for many years, and these are a few of our favourite routes. We've made this page as a community resource for people looking to go on their own bikepacking adventures.",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_6LEpbF": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Our workshop is where the magic happens - we build, service and repair a huge range of bicycles and e-bikes, and chances are we can help you.<br\/><br\/>Workshop hours are 8am-4pm Monday to Friday (the shop is open until 5pm weekdays, and 10am-4pm Saturdays, for drop-offs, pick-ups, and small repairs like flat tyres).<br\/><br\/><strong>On Saturdays there is one mechanic in the workshop, and they're only able to do small repairs such as tube changes. Services can't be booked for Saturdays. <\/strong>The form below allows you to book services. If you're after something else, please <a href=\"mailto:workshop%40omafiets.com.au?subject=&body=\">send us an email<\/a> or <a href=\"tel:+61280144228\">give us a call<\/a>.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_8k47pw",
+        "heading_YKA99r",
+        "richtext_6LEpbF"
+      ],
+      "custom_css": [
+        ".container {font-size: 20px !important; --container-max-width: 90%; padding-top: 2rem; padding-bottom: 2rem;}",
+        "@media (max-width: 800px) {.container {--container-max-width: 85%; font-size: 18px !important; padding-top: 3rem; padding-bottom: 2rem; }}"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "content_width": "xs",
+        "text_position": "start",
+        "remove_vertical_spacing": false
+      }
+    },
+    "custom_liquid_XrmBh6": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<iframe\n  src=\"https:\/\/bookings.hubtiger.com\/bikes?shop=HUB.B712EA1599F24932849A6628D96C02FA750D5DDAC5FF49919B59D3C772840B4B.TIGER&lang=en\"\n  frameborder=\"0\" allow=\"geolocation\" style=\"width: 100%; height: 950px;\"><\/iframe>",
+        "text_alignment": "center"
+      }
+    },
+    "slideshow_Tb7xh7": {
+      "type": "slideshow",
+      "blocks": {
+        "image_Hz3zYP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_28_my2025_home_teaser_verantwortungsbericht_1920x1024.jpg__1920x1024_q90_crop_subsampling-2_upscale.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/imgi_28_my2025_home_teaser_verantwortungsbericht_1920x1024.jpg__1920x1024_q90_crop_subsampling-2_upscale.jpg",
+            "subheading": "",
+            "title": "Brands",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_Hz3zYP"
+      ],
+      "disabled": true,
+      "name": "t:sections.slideshow.presets.slideshow.name",
+      "settings": {
+        "allow_transparent_header": true,
+        "show_next_section_button": false,
+        "media_size": "md",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "dac_logo_list_mrGLAQ": {
+      "type": "dac-logo-list",
+      "blocks": {
+        "logo_L6aWMU": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Surly.png",
+            "logo_width": 250,
+            "link": ""
+          }
+        },
+        "logo_R7tF67": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Brompron.png",
+            "logo_width": 250,
+            "link": ""
+          }
+        },
+        "logo_PwEJFe": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/riese.png",
+            "logo_width": 250,
+            "link": ""
+          }
+        },
+        "logo_xtxRTL": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/tern.png",
+            "logo_width": 250,
+            "link": ""
+          }
+        },
+        "logo_gLhG8b": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Curve.png",
+            "logo_width": 200,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_L6aWMU",
+        "logo_R7tF67",
+        "logo_PwEJFe",
+        "logo_xtxRTL",
+        "logo_gLhG8b"
+      ],
+      "name": "Logo List (DAC)",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "track_background": "#ffffff",
+        "invert_logo": false,
+        "separate_section_with_border": false,
+        "subheading": "",
+        "title": "",
+        "enable_auto_scroll": true,
+        "scroll_speed": 30,
+        "logo_height": 80,
+        "stack_on_mobile": true,
+        "items_per_row": 5,
+        "logo_item_background": "",
+        "logo_item_border": ""
+      }
+    },
+    "logo_list_nGmPAy": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_LdJjKk": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Surly.png",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_EKNpPe": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Brompron.png",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_j4TtzK": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/riese.png",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_yVR6be": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/tern.png",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_eKRTcA": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Curve.png",
+            "logo_width": 120,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_LdJjKk",
+        "logo_EKNpPe",
+        "logo_j4TtzK",
+        "logo_yVR6be",
+        "logo_eKRTcA"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".prose {text-align: left;}"
+      ],
+      "name": "t:sections.logo_list.presets.logo_list.name",
+      "settings": {
+        "color_scheme": "scheme-db1cf573-bbc8-457f-9866-387c3d17d916",
+        "separate_section_with_border": false,
+        "subheading": "",
+        "title": "Featured Bike Brands",
+        "stack_on_mobile": true,
+        "items_per_row": 5,
+        "logo_item_background": "",
+        "logo_item_border": ""
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "show_title": true,
+        "page_width": "xs"
+      }
+    }
+  },
+  "order": [
+    "dac_slideshow_swiper_TFrcTU",
+    "multi_column_xJVtU7",
+    "rich_text_nVfFcr",
+    "custom_liquid_XrmBh6",
+    "slideshow_Tb7xh7",
+    "dac_logo_list_mrGLAQ",
+    "logo_list_nGmPAy",
+    "main"
+  ]
+}

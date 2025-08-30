@@ -1,0 +1,129 @@
+{
+  "sections": {
+    "slideshow_9DbBnH": {
+      "type": "slideshow",
+      "blocks": {
+        "image_mLGWRn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/dsc-0118.webp",
+            "subheading": "",
+            "title": "{{ blog.title }}",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_mLGWRn"
+      ],
+      "name": "t:sections.slideshow.presets.slideshow.name",
+      "settings": {
+        "allow_transparent_header": true,
+        "show_next_section_button": false,
+        "media_size": "md",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "dac_quick_links_N4RxQA": {
+      "type": "dac-quick-links",
+      "name": "Quick Links",
+      "settings": {
+        "color_scheme": "scheme-3",
+        "section_padding": 15,
+        "quick_links": "explore-dac",
+        "title_override": "Explore"
+      }
+    },
+    "rich_text_AqXjhM": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_NGF9kE": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "heading_iLf3jE": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "We've been running shop rides around Sydney for many years, and these are a few of our favourite routes. We've made this page as a community resource for people looking to go on their own bikepacking adventures.",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_UqzUL9": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>We're specialists in designing and building the bike of your dreams. If you have needs that a stock bike can't meet, or have some epic plans, talks to us about a custom build.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_NGF9kE",
+        "heading_iLf3jE",
+        "richtext_UqzUL9"
+      ],
+      "custom_css": [
+        ".container {font-size: 24px !important; --container-max-width: 80%; padding-top: 2rem; padding-bottom: 2rem;}",
+        "@media (max-width: 800px) {.container {--container-max-width: 85%; font-size: 18px !important; padding-top: 3rem; padding-bottom: 2rem; }}"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "content_width": "xs",
+        "text_position": "center",
+        "remove_vertical_spacing": false
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "custom_css": [
+        ".container {padding-top: 0rem; padding-bottom: 2rem;}",
+        ".container {--container-max-width: 100%;}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "show_blog_title": false,
+        "show_rss_feed": false,
+        "show_tags": true,
+        "posts_per_page": 48,
+        "feature_first_blog_post": false,
+        "featured_blog_post_color_scheme": "",
+        "show_category": true,
+        "show_date": false,
+        "show_excerpt": true,
+        "show_read_more": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_9DbBnH",
+    "dac_quick_links_N4RxQA",
+    "rich_text_AqXjhM",
+    "main"
+  ]
+}

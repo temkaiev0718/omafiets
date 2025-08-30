@@ -1,0 +1,148 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "text-with-icons": {
+      "type": "text-with-icons",
+      "blocks": {
+        "icon-1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-award-gift",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Free delivery worldwide",
+            "content": "<p>Short content about your store<\/p>"
+          }
+        },
+        "icon-2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-award-gift",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Satisfied or refunded",
+            "content": "<p>Short content about your store<\/p>"
+          }
+        },
+        "icon-3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-award-gift",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Top-notch support",
+            "content": "<p>Short content about your store<\/p>"
+          }
+        },
+        "icon-4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-award-gift",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Secure payments",
+            "content": "<p>Short content about your store<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon-1",
+        "icon-2",
+        "icon-3",
+        "icon-4"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "stack_on_mobile": false,
+        "icon_color": "",
+        "text_color": "",
+        "text_alignment": "center"
+      }
+    },
+    "custom_liquid_4x7iWD": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".footer-column h3 {font-weight: bold; font-family: \"Poppins\", sans-serif;}",
+        ".no-bullets {list-style: none; padding: 0; margin: 0;}",
+        ".footer-link {color: #000; text-decoration: none; font-size: 16px;}",
+        ".footer-link:hover {text-decoration: underline;}",
+        ".social-icons {display: flex; gap: 10px;}",
+        ".social-link img {width: 40px; height: 40px; border: 2px solid #000; border-radius: 5px; padding: 5px; object-fit: contain;}",
+        ".social-link:first-child img {background: #1877f2; \/* Facebook Blue *\/}",
+        ".social-link:last-child img {background: #f4d03f; \/* Instagram Yellow *\/}"
+      ],
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "{% comment %}theme-check-disable UndefinedObject{% endcomment %}\n{{ 'section-footer.css' | asset_url | stylesheet_tag }}\n{{ 'component-newsletter.css' | asset_url | stylesheet_tag }}\n{{ 'component-list-menu.css' | asset_url | stylesheet_tag }}\n{{ 'component-list-payment.css' | asset_url | stylesheet_tag }}\n{{ 'component-list-social.css' | asset_url | stylesheet_tag }}\n\n{%- style -%}\n\n\/* ✅ General Footer Styling *\/\n.footer {\n    margin-top: 0px;\n}\n\n\/* ✅ Footer Background *\/\n.custom-footer {\n    background: #ffffff;\n    padding: 0px;\n}\n\n\/* ✅ Footer Main Container *\/\n.footer-main {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: space-between;\n    align-items: stretch; \/* ✅ Ensure all columns align *\/\n    border-top: 5px solid black;\n    padding: 0;\n}\n\n\/* ✅ Footer Columns *\/\n.footer-column {\n    flex-grow: 1;\n    flex-basis: 0;\n    display: flex;\n    flex-direction: column;\n    justify-content: stretch;\n    position: relative;\n    padding: 20px;\n    min-height: 100%;\n    border-right: 2px solid BLACK; \/* ✅ Ensure dividers *\/\n}\n\n\/* ✅ Ensure Equal Height for All Columns *\/\n.footer-main > .footer-column {\n    display: flex;\n    flex-direction: column;\n    justify-content: stretch;\n    align-items: stretch;\n}\n\n\/* ✅ Remove Last Column Border on Desktop *\/\n@media (min-width: 769px) {\n    .footer-column:last-child {\n        border-right: none !important;\n    }\n\n    \/* ✅ Fix Divider Not Reaching Full Height *\/\n    .footer-column:not(:last-child)::after {\n        content: \"\";\n        position: absolute;\n        top: 0;\n        right: 0;\n        width: 2px;\n        height: 100%;\n        background: black;\n    }\n}\n\n\/* ✅ Mobile Fix: Remove Right Borders *\/\n@media (max-width: 768px) {\n    .footer-main {\n        flex-direction: column;\n        border: none !important;\n        padding: 0 !important;\n    }\n\n    .footer-column {\n        width: 100%;\n        border: none !important;\n        text-align: center;\n        padding: 15px;\n    }\n\n    .footer-column:last-child {\n        border-bottom: none;\n    }\n\n    \/* ✅ Remove Extra Divider *\/\n    .footer-column:not(:last-child)::after {\n        display: none !important;\n    }\n\n    \/* ✅ Social Icons Centered *\/\n    .social-icons {\n        display: flex;\n        justify-content: center !important;\n        align-items: center;\n        gap: 10px;\n        width: 100%;\n    }\n}\n\n\/* ✅ Ensure Footer Legal Section is Centered *\/\n.footer-legal {\n    text-align: center;\n    padding-top: 20px;\n}\n\n\/* ✅ Debugging: Temporary Border to Check Layout *\/\n@media (min-width: 769px) {\n    .footer-main {\n        \n    }\n}\n\n{%- endstyle -%}\n\n\n\n<footer class=\"custom-footer\">\n  <div class=\"footer-main\">\n    <!-- Contact Us -->\n    <div class=\"footer-column red-background\">\n  <p>\n    <a href=\"tel:(02) 8014 4228\" class=\"footer-link\" style=\"color: white; text-decoration: none;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/phone-call.png?v=1740207154\" \n         alt=\"Phone Icon\" \n         width=\"20\" height=\"20\"\n         style=\"vertical-align: middle; margin-right: 5px; filter: invert(100%) brightness(200%);\">\n    (02) 8014 4228\n<\/p><\/a>\n\n      <a href=\"https:\/\/maps.app.goo.gl\/1MFnvLRZJLYtxpV37\" class=\"footer-link\" style=\"color: white; text-decoration: none;\"><p>\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/location.png?v=1740207172\" \n         alt=\"Location Icon\" \n         width=\"20\" height=\"20\"\n         style=\"vertical-align: middle; margin-right: 5px; \n                filter: invert(100%) brightness(200%); \n                -webkit-filter: invert(100%) brightness(200%);\">\n    278-282 Mitchell Rd, Alexandria NSW 2015\n<\/p><\/a>\n<p>\n    <a href=\"mailto:contact@omafiets.com.au\" class=\"footer-link\" style=\"color: white; text-decoration: none;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/mail.png?v=1740207167\" \n         alt=\"Mail Icon\" \n         width=\"20\" height=\"20\"\n         style=\"vertical-align: middle; margin-right: 5px; \n                filter: invert(100%) brightness(200%); \n                -webkit-filter: invert(100%) brightness(200%);\">\n    \n        contact@omafiets.com.au\n    <\/a>\n<\/p>\n\n      <p>Mon-Fri 9am-5pm, Sat 10am-4pm<\/br>Closed public holidays<\/p>\n      \n      <!-- Social Media Icons -->\n      <div class=\"social-icons\">\n        <a href=\"https:\/\/www.facebook.com\/omafiets\/\" target=\"_blank\" class=\"social-link\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/facebook-new.png?v=1737344593\" \n               alt=\"Facebook\" class=\"social-icon\">\n        <\/a>\n        <a href=\"https:\/\/www.instagram.com\/omafiets\/?hl=en\" target=\"_blank\" class=\"social-link\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/free-instagram-logo-icon-3497-thumb.png?v=1740100380\" \n               alt=\"Instagram\" class=\"social-icon\">\n        <\/a>\n      <\/div>\n    <\/div>\n\n    <!-- Quick Links -->\n    <div class=\"footer-column\">\n      <h3>Explore<\/h3>\n      <ul class=\"no-bullets\">\n        <li><a href=\"\/collections\/bicycles\" class=\"footer-link\">Bicycles<\/a><\/li>\n        <li><a href=\"\/collections\/e-bikes\" class=\"footer-link\">E-Bikes<\/a><\/li>\n        <li><a href=\"\/collections\/frames\" class=\"footer-link\">Frames<\/a><\/li>\n        <li><a href=\"\/collections\/accessories\" class=\"footer-link\">Accessories<\/a><\/li>\n        <li><a href=\"\/collections\/components\" class=\"footer-link\">Components<\/a><\/li>\n        <li><a href=\"\/collections\/workshop\" class=\"footer-link\">Workshop<\/a><\/li>\n        <li><a href=\"\/pages\/bike-hire\" class=\"footer-link\">Bike Hire<\/a><\/li>\n      <\/ul>\n    <\/div>\n\n    <!-- Information -->\n    <div class=\"footer-column\">\n      <h3>Information<\/h3>\n      <ul class=\"no-bullets\">\n        <li><a href=\"\/collections\/about-us\" class=\"footer-link\">About us<\/a><\/li> \n <li><a href=\"\/pages\/contact\" class=\"footer-link\">Contact us<\/a><\/li>\n        <li><a href=\"\/pages\/finance\" class=\"footer-link\">Finance<\/a><\/li>\n<li><a href=\"\/pages\/warranty-returns-exchanges\" class=\"footer-link\">Warranties, returns & exchanges<\/a><\/li>\n<li><a href=\"\/pages\/owners-manual\" class=\"footer-link\">Owner's manual<\/a><\/li>\n<li><a href=\"\/pages\/careers\" class=\"footer-link\">Careers<\/a><\/li>\n      <\/ul>\n    <\/div>\n  <\/div>\n\n  <!-- Footer Legal -->\n  <div class=\"footer-legal\">\n    <a href=\"https:\/\/paytherent.net.au\/\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/Pay_The_Rent_Logo_21111.png?v=1740092461\" width=\"100\" height=\"100\">\n    <\/a>    \n    <p>Omafiets is located on unceded Gadigal land – we pay our respects to Aboriginal elders past and present.<\/p>\n    <p>© Copyright Omafiets 2025<\/p>\n  <\/div>\n<\/footer>",
+        "text_alignment": "center"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "title": "Omafiets - It's Sydney for cycling",
+            "content": "<p>Omafiets is located on unceded Gadigal land – we pay our respects to Aboriginal elders past and present.<br\/><br\/><a href=\"tel:(02) 8014 4228\">(02) 8014 4228<\/a><\/p><p><a href=\"https:\/\/maps.app.goo.gl\/1MFnvLRZJLYtxpV37\">278-282 Mitchell Rd, Alexandria NSW 2015<\/a><\/p><p><a href=\"mailto:contact@omafiets.com.au\">contact@omafiets.com.au<\/a><\/p><p>Mon-Fri 9am-5pm, Sat 10am-4pm<br\/>Closed public holidays<\/p>",
+            "enable_follow_on_shop": false
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "explore",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "links_UEgRrh": {
+          "type": "links",
+          "settings": {
+            "menu": "information",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "title": "Newsletter",
+            "content": "<p>Sign up to our newsletter to receive exclusive offers.<\/p>",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "links",
+        "links_UEgRrh",
+        "newsletter"
+      ],
+      "settings": {
+        "color_scheme": "scheme-d7a80588-ec05-49af-be5b-16d80fa21fe2",
+        "separate_section_with_border": true,
+        "show_social_media": true,
+        "show_payment_icons": false,
+        "show_country_selector": false,
+        "show_country_name": false,
+        "show_country_flag": false,
+        "show_locale_selector": false
+      }
+    }
+  },
+  "order": [
+    "text-with-icons",
+    "custom_liquid_4x7iWD",
+    "footer"
+  ]
+}

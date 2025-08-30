@@ -1,0 +1,235 @@
+{
+  "sections": {
+    "1756527106b4dad397": {
+      "type": "apps",
+      "blocks": {
+        "categories_category_breadcrumbs_Q83BbV": {
+          "type": "shopify:\/\/apps\/categories\/blocks\/category-breadcrumbs\/2d8e3108-b94b-4b0c-8f03-e3726bad87be",
+          "settings": {
+            "override_linktext_colour": false,
+            "linktext_colour": "#0000ee",
+            "separator_colour": "#555555",
+            "producttitle_colour": "#555555",
+            "title_decoration": "",
+            "title_transform": "",
+            "spacing_above": 10,
+            "spacing_below": 0,
+            "sep_plus_class": "breadcrumb__sep_plus5",
+            "separator_char_code": "rsaquo;",
+            "hide_old_breadcrumb": false,
+            "show_catroot": true,
+            "link_catroot": "\/",
+            "text_catroot": "Home",
+            "show_tags": true,
+            "show_finalbread_as_textonly": false,
+            "insert_jsonld": true,
+            "insert_shortlinkfix": false,
+            "prod_multicat_sel": "leastprod",
+            "link_catall": "\/collections\/all",
+            "text_catall": "All Products",
+            "show_product_title": true,
+            "truncate_limit": 0,
+            "prod_ignore_referrer": false,
+            "old_breadcrumb_class": "breadcrumb"
+          }
+        }
+      },
+      "block_order": [
+        "categories_category_breadcrumbs_Q83BbV"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": true
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_style": "block",
+            "swatch_selector_style": "block_swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "omafiets_inventory_status_cFKrMb": {
+          "type": "shopify:\/\/apps\/omafiets\/blocks\/inventory_status\/13cfbc1f-6545-48d1-a115-73693b1f629c",
+          "settings": {
+            "in_stock_label": "In Stock",
+            "supplier_label": "Available from Supplier",
+            "primary_location_message": "Ships within 1-2 business days",
+            "supplier_message_template": "Ships in {total_days} business days (+{additional_days} days from supplier)",
+            "background_color": "#f9fafb",
+            "border_color": "#e5e7eb",
+            "in_stock_color": "#10b981",
+            "supplier_color": "#f59e0b",
+            "accent_color": "#3b82f6",
+            "font_size": 16,
+            "border_radius": 8,
+            "padding": 16,
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "border_width": 1,
+            "box_shadow": "",
+            "show_quantity": true,
+            "show_supplier_name": true,
+            "show_supplier_quantity": false,
+            "supplier_additional_days": 2,
+            "hide_when_unavailable": true
+          }
+        },
+        "pickup_availability_jx4imh": {
+          "type": "pickup_availability",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": false,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "#f4be4b",
+            "atc_button_text_color": "#000000",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "button_pKEPTR": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "text": "Booke a test ride",
+            "stretch": true,
+            "background": "#4671bc",
+            "text_color": "#ffffff"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false,
+            "show_below_gallery": true
+          }
+        },
+        "complementary_products": {
+          "type": "complementary_products",
+          "settings": {
+            "title": "Pairs well with",
+            "products_count": 6,
+            "show_below_gallery": false,
+            "stack_products": true,
+            "show_quick_buy": true
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "payment_terms",
+        "separator",
+        "variant_picker",
+        "quantity_selector",
+        "omafiets_inventory_status_cFKrMb",
+        "pickup_availability_jx4imh",
+        "buy_buttons",
+        "button_pKEPTR",
+        "description",
+        "complementary_products"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "container_size": "full",
+        "product_info_size": 35,
+        "show_sticky_add_to_cart": true,
+        "center_basic_info": false,
+        "desktop_media_layout": "grid_2x_highlighted",
+        "desktop_media_grid_gap": 30,
+        "mobile_controls": "dots",
+        "enable_media_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": false,
+        "hide_product_information": false,
+        "stack_products": false,
+        "recommendations_count": 10,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": "",
+        "title": "Related products",
+        "content": ""
+      }
+    },
+    "1756527182c13e4f0f": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_jVDcVy": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_jVDcVy"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false
+      }
+    }
+  },
+  "order": [
+    "1756527106b4dad397",
+    "main",
+    "related-products",
+    "1756527182c13e4f0f"
+  ]
+}

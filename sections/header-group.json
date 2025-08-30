@@ -1,0 +1,208 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement_bar_GQkeqH": {
+      "type": "announcement-bar",
+      "blocks": {
+        "message_tL6tRK": {
+          "type": "message",
+          "settings": {
+            "text": "278 - 282 Mitchell Rd, Alexandria NSW"
+          }
+        },
+        "message_Yp8Kzc": {
+          "type": "message",
+          "settings": {
+            "text": "Mon-Fri 9am-5pm, Sat 10am - 4pm"
+          }
+        },
+        "message_KwUXkU": {
+          "type": "message",
+          "disabled": true,
+          "settings": {
+            "text": "Call <a href=\"tel:+61280144228\">(02) 8014 4228<\/a> Email <a href=\"mailto:info@omafiets.com.au\" title=\"mailto:info@omafiets.com.au\">info@omafiets.com.au<\/a>"
+          }
+        }
+      },
+      "block_order": [
+        "message_tL6tRK",
+        "message_Yp8Kzc",
+        "message_KwUXkU"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".announcement-bar {height: 40px; font-size: 12px; display: flex; align-items: center; justify-content: center;}",
+        ".heading {position: relative; z-index: 1; font-weight: normal; line-height: 1; text-align: center;}"
+      ],
+      "name": "t:sections.announcement_bar.name",
+      "settings": {
+        "color_scheme": "scheme-9d3854d3-d30b-43eb-b622-6577dfe178cf",
+        "enable_sticky": true,
+        "autoplay": true,
+        "cycle_speed": 5,
+        "desktop_font_size": 13,
+        "mobile_font_size": 10
+      }
+    },
+    "custom_liquid_RmU8Qn": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "<div class=\"header-contact-bar\">\n    <div class=\"announcement-content\">\n        <span>\n            <a href=\"https:\/\/www.google.com\/maps\/search\/?api=1&query=278-282+Mitchell+Rd,+Alexandria+NSW+2015\" target=\"_blank\">\n                <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/location.png?v=1740207172\" class=\"icon\" alt=\"Location\">\n                278-282 Mitchell Rd, Alexandria NSW 2015\n            <\/a>\n        <\/span>\n        <span>\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/clock.png?v=1741057801\" alt=\"Clock\" class=\"icon\">\n            Mon-Fri 9AM-5PM, Sat 10AM-4PM\n        <\/span>\n        <span>\n            <a href=\"tel:+61280144228\">\n                <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/phone-call.png?v=1740207154\" alt=\"Phone\" class=\"icon\">\n                (02) 8014 4228\n            <\/a>\n        <\/span>\n        <span>\n            <a href=\"https:\/\/11fi2h-4b.myshopify.com\/pages\/contact\">\n                <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0911\/3970\/3094\/files\/mail.png?v=1740207167\" alt=\"Email\" class=\"icon\">\n                Contact Us\n            <\/a>\n        <\/span>\n    <\/div>\n<\/div>\n\n<style>\n    \/* Hide contact bar on mobile *\/\n    @media (max-width: 768px) {\n        .header-contact-bar {\n            display: none !important;\n        }\n    }\n\n    \/* Desktop styles *\/\n    .header-contact-bar {\n        background: #E85643;\n\/* Change this if you want a different background color *\/\n        color: black;\n        padding: 0px 0;\n        text-align: center;\n        font-size: 14px;\n    }\n\n.header-announcement-bar {\n        background: #F4BE4D;\n\/* Change this if you want a different background color *\/\n        color: black;\n        padding: 0px 0;\n        text-align: center;\n        font-size: 20px;\n    }\n\n    .announcement-content {\n        display: flex;\n        justify-content: left;\n        gap: 20px;\n        align-items: left;\n    }\n\n    .announcement-content a {\n        color: white;\n        text-decoration: none;\n    }\n\n    .announcement-content .icon {\n        width: 16px;\n        height: 16px;\n        margin-right: 5px;\n        vertical-align: left;\n    }\n<\/style>",
+        "text_alignment": "center"
+      }
+    },
+    "countdown-timer": {
+      "type": "countdown-condensed",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "schema-3",
+        "content": "super Sale Up to 40% off",
+        "link_text": "shop now",
+        "link_url": "shopify:\/\/collections\/all",
+        "expiration_date": "2025-11-25",
+        "expiration_behavior": "leave",
+        "desktop_justification": "space-between"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "mega_menu_LERazg": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "Bicycles",
+            "images_position": "right",
+            "image_1": "shopify:\/\/shop_images\/Axle-Pack-4-scaled.jpg",
+            "image_1_heading": "Test",
+            "image_1_text": "Testing",
+            "image_1_link": "",
+            "image_2": "shopify:\/\/shop_images\/Axle-Pack-4-scaled.jpg",
+            "image_2_heading": "Test",
+            "image_2_text": "Testing",
+            "image_2_link": ""
+          }
+        },
+        "mega_menu_MGrEKG": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "E-bikes",
+            "images_position": "right",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        },
+        "mega_menu_KpLFrR": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "Accessories",
+            "images_position": "right",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        },
+        "mega_menu_LeWJwU": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "Components",
+            "images_position": "right",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        },
+        "mega_menu_mKhRkY": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "Workshop",
+            "images_position": "right",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        },
+        "mega_menu_7xJQpe": {
+          "type": "mega_menu",
+          "settings": {
+            "menu_item": "Explore",
+            "images_position": "right",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "mega_menu_LERazg",
+        "mega_menu_MGrEKG",
+        "mega_menu_KpLFrR",
+        "mega_menu_LeWJwU",
+        "mega_menu_mKhRkY",
+        "mega_menu_7xJQpe"
+      ],
+      "custom_css": [
+        ".header {z-index: 103;}",
+        ".container {--container-max-width: 100%; —container-gutter: 40px;}",
+        ".mega-menu__promo {column-gap: 2px; overflow: hidden;}",
+        ".mega-menu__promo .group {position: relative;}",
+        ".mega-menu__promo .group > .v-stack {position: absolute; inset: 0; padding: 1.5rem; height: 100%; width: 100%; text-align: left; display: flex; flex-direction: column; justify-content: space-between;}",
+        ".mega-menu__promo .group > .v-stack p.h6,.mega-menu__promo .group > .v-stack p.smallcaps {text-transform: none; color: #fff;}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "enable_sticky": true,
+        "hide_on_scroll": false,
+        "show_separation_border": true,
+        "reduce_padding": false,
+        "logo": "shopify:\/\/shop_images\/Omafiets-Black_d2f04cad-f112-44bc-9415-b33a51667120.png",
+        "logo_max_width": 190,
+        "logo_mobile_max_width": 150,
+        "menu": "main-menu-new-dac",
+        "sidebar_menu": "",
+        "menu_open_trigger": "click",
+        "menu_text_font": "body",
+        "enable_search": true,
+        "sidebar_color_scheme": "schema-2",
+        "sidebar_text_font": "body",
+        "sidebar_show_dividers": false,
+        "sidebar_open_second_level_menus": false,
+        "layout": "logo_left_navigation_inline",
+        "show_icons": true,
+        "show_country_selector": false,
+        "show_country_name": false,
+        "show_country_flag": true,
+        "show_locale_selector": false,
+        "transparent_header_text_color": "#ffffff",
+        "transparent_logo": "shopify:\/\/shop_images\/Omafiets-White_ce07d1fe-aa09-4c2d-ab91-a310f9d6384f.png"
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_GQkeqH",
+    "custom_liquid_RmU8Qn",
+    "countdown-timer",
+    "header"
+  ]
+}
